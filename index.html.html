@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil Singh Rana - Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        header {
+            background: #0752ad;
+            color: white;
+            padding: 25px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            margin: 5px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background: #003b80;
+            border-radius: 5px;
+        }
+
+        section {
+            padding: 30px 20px;
+            margin: 15px auto;
+            background: #fff;
+            border-bottom: 2px solid #ddd;
+        }
+
+        h2 {
+            color: #0752ad;
+            margin-bottom: 20px;
+        }
+
+        .profile {
+            width: 120px;
+            height: 120px;
+            background: #0752ad;
+            color: white;
+            border-radius: 50%;
+            font-size: 35px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 15px auto;
+        }
+
+        #about p {
+            margin: 10px auto;
+            max-width: 750px;
+        }
+
+        .education, .project {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 650px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        table {
+            width: 70%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 10px;
+        }
+
+        th {
+            background: #0752ad;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #e6efff;
+        }
+
+        .project-link {
+            display: inline-block;
+            background: #0752ad;
+            color: white;
+            padding: 10px 18px;
+            margin-top: 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .project-link:hover, button:hover {
+            background: #003b80;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 2px 8px #ccc;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: left;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        button {
+            background: #0752ad;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #0752ad;
+            color: white;
+            padding: 18px;
+        }
+
+        .back-top {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background: #0752ad;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 600px) {
+            table {
+                width: 100%;
+            }
+
+            nav a {
+                padding: 6px;
+                font-size: 13px;
+            }
+
+            section {
+                padding: 20px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header id="top">
+    <h1>Nikhil Singh Rana</h1>
+    <p>BCA Student | Artificial Intelligence & Data Science</p>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="profile">NS</div>
+
+    <p>Hello! My name is Nikhil Singh Rana. I am pursuing BCA in Artificial Intelligence and Data Science from K.R. Mangalam University.</p>
+
+    <p>I enjoy learning about computers, programming and new technologies. My goal is to improve my technical skills and become a better developer.</p>
+
+    <p><strong>My Motto:</strong> Learn something new every day.</p>
+</section>
+
+<section id="skills">
+    <h2>Education & Technical Skills</h2>
+
+    <div class="education">
+        <p><strong>University:</strong> K.R. Mangalam University</p>
+        <p><strong>Course:</strong> BCA - AI & Data Science</p>
+        <p><strong>Duration:</strong> 3 Years</p>
+    </div>
+
+    <h3>My Skills</h3>
+
+    <table>
+        <tr>
+            <th>Skill</th>
+            <th>Category</th>
+        </tr>
+        <tr>
+            <td>HTML5</td>
+            <td>Web Development</td>
+        </tr>
+        <tr>
+            <td>CSS3</td>
+            <td>Web Development</td>
+        </tr>
+        <tr>
+            <td>Python</td>
+            <td>Programming</td>
+        </tr>
+        <tr>
+            <td>JavaScript Basics</td>
+            <td>Programming</td>
+        </tr>
+        <tr>
+            <td>Artificial Intelligence</td>
+            <td>Technology</td>
+        </tr>
+        <tr>
+            <td>Data Science</td>
+            <td>Technology</td>
+        </tr>
+        <tr>
+            <td>GitHub</td>
+            <td>Version Control</td>
+        </tr>
+    </table>
+</section>
+
+<section id="projects">
+    <h2>Featured Project</h2>
+
+    <div class="project">
+        <h3>Personal Portfolio Website</h3>
+
+        <p>A personal portfolio website created using HTML and CSS to display my introduction, education, technical skills and contact information.</p>
+
+        <p><strong>Technologies:</strong> HTML5 and CSS3</p>
+
+        <a class="project-link" href="https://github.com/nikhilrana2029" target="_blank">
+            Visit GitHub
+        </a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Information</h2>
+
+    <p><strong>Name:</strong> Nikhil Singh Rana</p>
+
+    <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/nikhilrana2029" target="_blank">
+            nikhilrana2029
+        </a>
+    </p>
+
+    <h3>Send a Message</h3>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" placeholder="Write your message" required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Nikhil Singh Rana | Built with HTML and CSS</p>
+</footer>
+
+<a href="#top" class="back-top">↑ Back to Top</a>
+
+</body>
+</html>
